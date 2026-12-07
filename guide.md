@@ -1,3 +1,5 @@
+> **Gadix fork:** This detailed documentation describes the original StopBadBots v1.1. Which rules were removed or changed, and why, is listed in the README under "What changed".
+>
 > **Gadix-Fork:** Diese Detaildokumentation beschreibt den ursprünglichen StopBadBots-Stand v1.1. Welche Regeln entfernt oder geändert wurden und warum, steht in der README im Abschnitt „Was geändert wurde“.
 
 ## StopBadBots WAF - Additional Security Rules: Detailed Documentation
