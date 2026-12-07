@@ -84,7 +84,7 @@ which are included via custom directives (1000007 kept firing). That is why the 
 
 > **Fork-Anpassungen (07.12.2026):** Bereinigte Fassung als **Ergänzung zu `comodo_free` unter Plesk**.
 > Ziel: keine neuen Fehlalarme, keine teuren Prüfungen (nur Phase 1, kein Request-/Response-Body).
-> Grundlage der Entscheidungen: ModSecurity-Audit-Logs von srv05 und srv06 (07.12.2026) sowie
+> Grundlage der Entscheidungen: ModSecurity-Audit-Logs von zwei Produktivservern (07.12.2026) sowie
 > ein Abgleich der Bot-Liste mit ca. 7.000 echten Browser- und 460 legitimen Crawler-User-Agents.
 > Die Originaldokumentation folgt weiter unten. Sie beschreibt noch den ursprünglichen Stand.
 
@@ -116,7 +116,7 @@ außer dem 404-Zähler (1000028), der nur den Statuscode liest.
 
 | Regel | Änderung | Grund |
 |---|---|---|
-| 1000002/1000003 Methoden-Whitelist | entfernt | Sperrt WebDAV (Nextcloud: PROPFIND, LOCK …), CORS-Preflight (OPTIONS) und REST-APIs (PUT/DELETE). Im Log: Nextcloud von srv06 auf srv05 geblockt. |
+| 1000002/1000003 Methoden-Whitelist | entfernt | Sperrt WebDAV (Nextcloud: PROPFIND, LOCK …), CORS-Preflight (OPTIONS) und REST-APIs (PUT/DELETE). Im Log: Nextcloud-Abfrage zwischen zwei Servern geblockt. |
 | 1000005–1000007 HEAD-Limit | entfernt | Mehr als 1 HEAD pro Minute ist normal: UptimeRobot, Plesk-Dienst (`plesk-service.localdomain`), HumHub-App (`Dart/…`). Im Log ausschließlich Fehlalarme. |
 | 1000004/1000028 404-Limit | entschärft: mehr als 20 in 60 s statt mehr als 5 in 180 s | Im Log traf es nur Scanner mit Hunderten Anfragen pro Sekunde. Bei 5 wären echte Besucher bei fehlenden Icons, Source-Maps oder einem Theme-Wechsel gefährdet. Bei WordPress spart die Sperre den PHP-Start je 404. |
 | 1000008, 1000009, 1000011 | in `bad-bots.data` zusammengeführt | Eine Regel statt vier. Dienste entfernt: hexometer, sitelockspider, virusdie. |
