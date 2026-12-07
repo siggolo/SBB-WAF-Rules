@@ -1,4 +1,10 @@
-# 23 Sept 2026 – bereinigt 07 Dez 2026
+# Unerwuenschte Bots / Scanner (User-Agent, Teilstring, Gross-/Kleinschreibung egal)
+# Basis: StopBadBots-Liste 23.09.2026, bereinigt 07.12.2026 (Gadix):
+# - legitime Suchmaschinen, KI-Dienste, Archive und Link-Vorschauen entfernt
+# - generische HTTP-Bibliotheken entfernt (Webhooks/Cronjobs/Integrationen)
+# - zu kurze/allgemeine Teilstrings entfernt (Kollateralschaden, z. B. Geraetenamen in Android-UAs)
+# - Scanner-Liste aus Regel 1000011 und UAs aus 1000008/1000009 hier zusammengefuehrt
+# - Eintraege, die bereits von einem kuerzeren Eintrag abgedeckt sind, entfernt
 01h4x.com
 360Spider
 404checker
@@ -10,27 +16,20 @@ a href=
 ADmantX
 adsarobot
 AdsTxtCrawlerTP
-advanced email extractor
 AfD-Verbotsverfahren
 agdm79@mail.ru
 AhrefsBot
 AIBOT
 AiHitBot
-aiohttp
 Aipbot
-Alexibot
-ALittle  Client
 ALittle Client
 Aliyun
-AliyunSecBot
 Alligator
 AllSubmitter
 AlphaBot
 amiga-aweb/3.4
 Anarchie
 Anarchy
-Anarchy99
-Ankit
 AnonymousFox
 Anthill
 Apexoo
@@ -38,11 +37,9 @@ appspider
 arachni
 ASPSeek
 Asterias
-athens
 atomic_email_hunter
 Atomseobot
 atspider
-Attach
 attache
 autoemailspider
 AutomatlasBot
@@ -51,43 +48,33 @@ AwarioBot
 AwarioRssBot
 AwarioSmartBot
 backdoor
-BackDoorBot
 Backlink-Ceck
 BacklinkCrawler
 BacklinksExtendedBot
 BackStreet
 BackWeb
-Badass
-Bandit
 Barkrowler
 BatchFTP
-Battleztar  Bazinga
+Battleztar Bazinga
 BBBike
 BDCbot
 BDFetch
 betabot
 bewica-security-scan
 BFAC
-Bigfoot
 Bitacle
-Black  Hole
-black hole
+Black Hole
 Blackboard
 BlackWidow
 BLEXBot
-Blow
 BlowFish
 Boardreader
-Bolt
 BotALot
 botversion
 Brandprotect
 Brandwatch
-Buck
-Buddy
 BuiltBotTough
 BuiltWith
-Bullseye
 BunnySlippers
 butch__2.1.1
 BuzzSumo
@@ -107,15 +94,13 @@ ChinaClaw
 Chlooe
 Claritybot
 clark-crawler
-Cloud  mapping
+Cloud mapping
 cmsmap
 Cocolyzebot
 Cogentbot
 cognitiveseo
 CollecteEntreprisesBot
-Collector
 colonel
-com.plumanalytics
 commix
 compatible ; msie
 compatible ;.
@@ -124,39 +109,30 @@ concealed defense
 contactbot/
 contentsmartz
 converacrawler
-Copier
 copyguard
 CopyRightCheck
 Copyscape
 core-project/1
-Cosmos
 Craftbot
 crawl.sogou.com
 crawler.feedback
 crawler4j
-Crawling  at  Home  Project
+Crawling at Home Project
 CrazyWebCrawler
-Crescent
 crescent internet toolpak
 CrunchBot
-CSHttp
-Curious
-Custo
+cyberscan.io
 CyclantisBot
 CyotekWebCopy
-Dalvik
 DatabaseDriverMysqli
 DataCha0s
 dataforseo.com
 DataForSeoBot
-dataforseobot
 dataprovider
 DBLBot
 demandbase-bot
-Demon
 Detectify
 Deusu
-Devil
 digimarc webreader
 Digincore
 DigitalPebble
@@ -165,26 +141,22 @@ DIIbot
 dirbuster
 Discobot
 Discoverybot
-Dispatch
 DittoSpyder
 DnBCrawler-Analytics
 DnyzBot
 DomainAppender
 DomainCrawler
-Domains  Project
+Domains Project
 DomainSigmaCrawler
 domainsproject.org
 DomainStatsBot
 DomCopBot
 Dotbot
 DotDotPwn
-Download  Wonder
+Download Wonder
 Dragonfly
-Drip
 droopescan
-DSearch
-DTS  Agent
-dts agent
+DTS Agent
 EasyDL
 Ebingbong
 eCatch
@@ -193,30 +165,24 @@ ecollector
 Ecxi
 educate search vxb
 EirGrabber
-EMail  Siphon
-EMail  Wolf
 email extractor
+EMail Wolf
 emailcollect
 emailharvest
 emailreaper
-emailsiphon
 eo browse
 EroCrawler
 evc-batch
 everyfeed-spider
-Evil
-Express  WebPictures
+Express WebPictures
 ExtLinksBot
-Extractor
 ExtractorPro
-extractorpro
-Extreme  Picture  Finder
+Extreme Picture Finder
 EyeNetIE
 Ezooms
 fantombrowser
 fastlwspider
 faxobot
-FDM
 feroxbuster
 FHscan
 fiddler
@@ -233,7 +199,6 @@ Freeuploader
 FrontPage
 full web bot
 Fuzz
-fuzz faster
 FyberSpider
 Fyrebot
 G-i-g-a-b-o-t
@@ -252,9 +217,7 @@ Go!Zilla
 Go-Ahead-Got-It
 gobuster
 gopher
-Gotit
 GoZilla
-Grabber
 GrabNet
 Grafula
 GrapeFX
@@ -262,93 +225,71 @@ GrapeshotCrawler
 graphql-cop
 graphw00f
 Greenbone OS
-GridBot
 grub crawler
 grub-client
 GT::WWW
-GuzzleHttp
 Haansoft
 hanzoweb
 HaosouSpider
-Harvest
 havij
 HeadlessChrome
 HEADMasterSEO
-Heritrix
-hexometer
 hhjhj@yahoo
 hl_ftien_spider
 Hloader
 HMView
 HonoluluBot
 HTMLparser
-HTTP::Lite
 HTTrack
 Humanlinks
-HybridBot
-Iblog
 Id-search
 IDBot
 IDBTE4M
 IlseBot
-Image  Fetch
-Image  Sucker
+Image Fetch
+Image Sucker
 imagesift.com
 ImagesiftBot
-IndeedBot
-Indy  Library
-indy library
+Indy Library
 infobot
 InfoNaviRobot
-Information  Security  Team  InfraSec  Scanner
 InfoTekies
-InfraSec  Scanner
-injection
+InfraSec Scanner
 instabid
 Intelliseek
 InterGET
-Internet  Ninja
 internet exploiter sux
-internet ninja
+Internet Ninja
 internet-exprorer
 InternetMeasurement
 InternetSeer
-internetVista  monitor
+internetVista monitor
 ips-agent
-Iria
 ironwasp
 isitwp.com
 Iskanie
-jakarta
 JamesBOT
-jbrofuzz
 JennyBot
 JetCar
-Jetty
 JikeSpider
-JOC  Web  Spider
-Joomla
+JOC Web Spider
 joomscan
 jorgee
 jSQL
 JustView
 Jyxobot
 Kadimus
-Kenjin  Spider
-Keybot  Translation-Search-Machine
-Keyword  Density
-Kinza
+Kenjin Spider
+Keybot Translation-Search-Machine
+Keyword Density
 Kozmosbot
 l9explore
 l9tcpid
 Lanshanbot
 Larbin
-larbin@unspecified
-Leap
 LeechFTP
 LeechGet
 LexiBot
-LFImap
 LFISuite
 Lftp
 LibWeb
@@ -357,7 +298,6 @@ LieBaoFast
 Likse
 Linkbot
 linkdexbot
-LinkextractorPro
 linkfluence
 LinkpadBot
 LinkScan
@@ -367,29 +307,25 @@ LinqiaMetadataDownloaderBot
 LinqiaRSSBot
 LinqiaScrapeBot
 Lipperhey
-Lipperhey  Spider
 Litemage_walker
 Lmspider
 LNSpiderguy
 Ltx71
-lwp-request
-lwp-trivial
-LWP::Simple
 Mag-Net
 Magnet
 magpie-crawler
 Mail.RU_Bot
-Majestic  SEO
+Majestic SEO
 Majestic-SEO
 Majestic12
 MarkMonitor
 MarkWatch
-Mass  Downloader
+Mass Downloader
 masscan
-Mata  Hari
+Mata Hari
 MauiBot
 Mb2345Browser
-MeanPath  Bot
+MeanPath Bot
 meanpathbot
 Mediatoolkitbot
 mediawords
@@ -397,25 +333,21 @@ MegaIndex.ru
 Metauri
 MFC_Tear_Sample
 MicroMessenger
-Microsoft  Data  Access
-Microsoft  URL  Control
+Microsoft Data Access
 microsoft internet explorer/5.0
 microsoft url
-MIDown  tool
+MIDown tool
 MIIxpc
 Minefield
 missigua
-Mister  PiX
+Mister PiX
 MJ12bot
-Moblie  Safari
-Mojolicious
-MolokaiBot
+Moblie Safari
 morfeus
-Morfeus  Fucking  Scanner
-morfeus fucking scanner
 morzilla
 mosiac 1
 Mozilla/3.mozilla/2.01
+Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.0)
 Mozilla/4.0 (Hydra)
 Mozilla/5.0 (compatible; AppScan;
 Mozilla/5.0 (compatible; Panoptic
@@ -424,23 +356,21 @@ Mozilla/6.0
 Mozlila
 MQQBrowser
 Mr.4x3
-MSFrontPage
 MSIECrawler
 Msrabot
 MTRobot
 muhstik-scan
 Musobot
 n-stalker
-Name  Intelligence
+Name Intelligence
 nameofagent
 Nameprotect
 Navroad
 NearSite
-Needle
 nessus
-Net  Vampire
+Net Vampire
 NetAnts
-netEstate  NE  Crawler
+netEstate NE Crawler
 netlab360
 NetLyzer
 NetMechanic
@@ -459,7 +389,6 @@ Niki-bot
 nikto
 NimbleCrawler
 Nimbostratus
-Ninja
 nmap
 no browser
 nokia-waptoolkit
@@ -467,11 +396,10 @@ noseyparker
 NPbot
 nuclei
 Nutch
-Octopus
-Offline  Explorer
-Offline  Navigator
+Offline Explorer
+Offline Navigator
 omgili
-OnCrawl
+oncrawl.com
 OnetBound
 Openfind
 OpenLinkProfiler
@@ -481,22 +409,20 @@ OrangeSpider
 OutclicksBot
 OutfoxBot
 packrat
-Page  Analyzer
-page  scorer
+Page Analyzer
+page scorer
 PageAnalyzer
 PageGrabber
 PageScorer
 PageThing.com
 Pandalytics
 Panscient
-panscient.com
-Papa  Foto
+Papa Foto
 Pavuk
 pcBrowser
 pe 1.4
 PeoplePal
 Petalbot
-PetalBot-Video
 PHPCrawl
 Pi-Monster
 Picscout
@@ -510,10 +436,7 @@ PleaseCrawl
 plumanalytics
 pmafind
 Pockey
-POE-Component-Client-HTTP
-polaris  version
-PostmanRuntime
-probe-image-size
+polaris version
 Probethenet
 program shareware 1.0.
 ProPowerBot
@@ -523,33 +446,23 @@ Psbot
 psurf
 psycheclone
 Pu_iN
-Pump
 Punkspider
 Puppeteer
 PxBroker
-PyCurl
-Python-requests
-Python-urllib
-qualysguard
-QueryN  Metasearch
+qualys
+QueryN Metasearch
 Quick-Crawler
 Rainbot
 RankActive
-RankActiveLinkBot
 RankFlex
 RankingBot
-RankingBot2
 Rankivabot
 RankurBot
 Re-re
 RealDownload
-Reaper
 RebelMouse
-Recorder
-RedesScrapy
 ReGet
 RepoMonkey
-Ripper
 ripz
 RocketCrawler
 Rogerbot
@@ -561,7 +474,6 @@ safexplorer tl
 SalesIntelligent
 satoristudio.net
 SBIder
-scalaj-http
 scan.lol
 ScanAlert
 Scanbot
@@ -578,22 +490,13 @@ securityagent
 Selenium
 SemanticJuice
 Semrush
-SemrushBot
-SemrushBot-BA
-SemrushBot-FT
-SemrushBot-OCOB
-SemrushBot-SI
-SemrushBot-SWA
 SentiBot
 SenutoBot
 seobility
-SeobilityBot
 SeoCherryBot
 seocompany.store
 SEOkicks
-SEOkicks-Robot
 SEOlyt
-SEOlyticsCrawler
 Seomoz
 SEOprofiler
 seoscanners
@@ -602,35 +505,28 @@ seostar
 SEOstats
 serpstatbot
 sexsearcher
-shai
 Shodan
 shortscan
 Siphon
 SISTRIX
-Site  Sucker
+Site Sucker
 SiteAuditBot
 Sitebeam
 sitechecker.pro
 SiteCheckerBotCrawler
 SiteExplorer
-Siteimprove
-SiteLockSpider
-sitelockspider
-siteripz
 SiteSnagger
-sitesnagger
 SiteSucker
 Sitevigil
 skipfish
 SlySearch
 SmartDownload
 SMTBot
-Snake
 Snapbot
 Snoopy
 SocialRankIOBot
 Sociscraper
-Sogou  web  spider
+Sogou web spider
 SogouSearch
 sogouspider
 Sosospider
@@ -639,10 +535,8 @@ sp_auditbot
 SpaceBison
 Spammen
 SpankBot
-Spanner
 Spbot
 Spider_Bot
-Spider_Bot/3.0
 Spinn3r
 SplitSignalBot
 SputnikBot
@@ -652,11 +546,7 @@ sqlninja
 Sqlworm
 Sqworm
 SSTIMap
-Steeler
 stress test
-Stripper
-Sucker
-Sucuri
 SuperBot
 SuperHTTP
 Surfbot
@@ -668,99 +558,77 @@ Szukacz
 T0PHackTeam
 T8Abot
 takeout
-tAkeOut
 Teleport
-teleport pro
-TeleportPro
 Telesoft
 Telesphoreo
 Telesphorep
-The  Intraformant
+The Intraformant
 TheNomad
 this is an exploit
 Thumbor
 TightTwatBot
 TInjA
 TinyTestBot
-Titan
 Toata
-toata dragostea mea pentru diavola
 Tollbit
 Toweyabot
 tplmap
 Tracemyfile
 Trendiction
-trendiction.com
-trendiction.de
-Trendictionbot
 True_Robot
 TruffleHog
 TsunamiSecurityScanner
 turing machine
 Turingos
 Turnitin
-TurnitinBot
 TwengaBot
-Twice
-Typhoeus
 ubermetrics-technologies.com
 under the rainbow 2.
 UnisterBot
 Upflow
-URLy  Warning
+URLy Warning
 URLy.Warning
 user-agent:
-UT-Dorkbot/1.0
+ut-dorkbot
 V-BOT
-Vacuum
 vadixbot
 Vagabondo
-VB  Project
-VCI
+VB Project
 vega/
 VelenPublicWebCrawler
 VeriCiteCrawler
-via
 VidibleScraper
-virusdie
-virusdie-sdsnetwork
 VoidEYE
-Voil
 Voltron
 voyagerx.com
 w3af.org
 w3mir
 Wallpapers
-Wallpapers/3.0
-WallpapersHD
 wapiti
 WASALive-Bot
 WBSearchBot
-Web  Auto
-Web  Collage
-Web  Enhancer
-Web  Fetch
-Web  Fuck
-Web  Pix
-Web  Sauger
-Web  Sucker
+Web Auto
 web by mail
+Web Collage
 web downloader
+Web Enhancer
+Web Fetch
+Web Fuck
+Web Pix
+Web Sauger
+Web Sucker
 Webalta
 webaltbot
 WebAuto
 WebBandit
-webbandit
 WebCollage
 WebCopier
 webemailextrac
-webemailextract
 WebEnhancer
 WebFetch
 WebFuck
 webgains-bot
-WebGo  IS
-WebImageCollector
+WebGo IS
 WebLeacher
 WebmasterWorldForumBot
 webmeup-crawler
@@ -771,26 +639,21 @@ webprosbot
 WebReaper
 WebSauger
 webshag
-Webster
 webster pro
 WebStripper
 WebSucker
 webvulnscan
-WebWhacker
 WebZIP
 WellKnownBot
 wells search ii
 wep Search 00
-Whack
 Whacker
 whatwaf
 whatweb
 WhiteHat Security
-Who.is  Bot
-Widow
-WinHTTrack
+Who.is Bot
 wisebot
-WiseGuys  Robot
+WiseGuys Robot
 Wonderbot
 Woobot
 wordpress/4.01
@@ -800,33 +663,26 @@ WPProbe
 wprecon
 wpscan
 WWW-Collector-E
-WWW-Mechanize
-WWW::Mechanize
 WWWOFFLE
 x09Mozilla
 x22Mozilla
-Xaldon  WebSpider
+Xaldon WebSpider
 Xaldon_WebSpider
 Xenu
 xmlrpc exploit
 xpymep1.exe
 xsser
 xsstrike
-YaK
 YesWeHack-Hunter
 YisouSpider
 YouBot
 YoudaoBot
 Zade
 Zauba
-zauba.io
 Zermelo
-Zeus
 zgrab
 Zitebot
 zmeu
-ZmEu
 ZoomBot
-ZoominfoBot
 ZumBot
 ZyBorg
