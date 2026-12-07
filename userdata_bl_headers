@@ -1,20 +1,25 @@
 # Put your headers blacklist here
+#
+# Wird von Comodo-Regel 210740 gelesen und gehoert in den comodo_free-Ordner
+# (nicht in den custom-Ordner). Achtung: Plesk ersetzt diesen Ordner bei jedem
+# Comodo-Update; eigene Aenderungen gehen dann verloren.
+#
+# Bereinigt 07.12.2026 (Gadix). Entfernt, weil legitime Clients sie senden:
+#   Accept-Charset            (aeltere Clients/Crawler, harmlos)
+#   Expect                    (curl/PHP-curl bei POST > 1 KB -> Webhooks, APIs)
+#   X-Http-Method-Override,
+#   X-Http-Method,
+#   X-Method-Override         (WordPress REST-API nutzt den Override als Fallback)
+#
+# Hinweis WebDAV: Lock-Token, Translate und Content-Range stammen aus der
+# Comodo-Vorgabe. Windows-WebDAV und einige Upload-Skripte senden sie. Bei
+# Problemen mit Nextcloud-WebDAV hier entfernen.
 
 Proxy-Connection
 Lock-Token
 Content-Range
 Translate
-# new june 2026
-# Obsoleto, Only bots use that
-Accept-Charset
-# Method tampering
-X-Http-Method-Override
-X-Http-Method
-X-Method-Override
-# HTTP smuggling
-Expect
-# Proxy abuse (similar to Proxy-Connection)
+# httpoxy (CVE-2016-5385)
 Proxy
-# Frameworks internos (Laravel/Symfony)
+# Next.js Middleware-Bypass (CVE-2025-29927)
 X-Middleware-Subrequest
-# User-Agent <<<< test
